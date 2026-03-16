@@ -1,0 +1,21 @@
+name: tess-ml
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - numpy
+  - pandas
+  - matplotlib
+  - scikit-learn
+  - jupyter
+  - ipykernel
+  - astropy
+  # Lightkurve is the specialized library for TESS/Kepler data
+  - lightkurve
+  # Tensorflow for the Neural Network (Phase 2 & 3)
+  - tensorflow
+  - pip:
+    - pydot
+    - graphviz
